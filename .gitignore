@@ -1,0 +1,7 @@
+*.pdb
+*.tmp
+*.log
+selftest_out.txt
+.vs/
+bin/
+obj/
